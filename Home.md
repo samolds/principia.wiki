@@ -28,4 +28,4 @@ Also, I know that Dalton was interested in looking at my .vimrc file that I use 
 
 
 ### Meeting Minutes:
-* [9/24/15](https://github.com/samolds/madadasa/wiki/minutes/9-24-15)
+* [9/24/15](https://github.com/samolds/madadasa/wiki/minutes-9-24-15)
