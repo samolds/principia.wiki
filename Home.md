@@ -27,5 +27,5 @@ I'm going to try and make a little Git reference sheet of the stuff I find the m
 Also, I know that Dalton was interested in looking at my .vimrc file that I use to configure my Vim environment. Again, mine is super simple compared to some of the absurd customizations you can start doing with Vim. But I pushed [this repository](http://github.com/samolds/devconf) with all of my configuration files that I use.
 
 
-Meeting Minutes:
+### Meeting Minutes:
 * [9/24/15](https://github.com/samolds/madadasa/wiki/minutes/9-24-15)
