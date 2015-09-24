@@ -12,7 +12,6 @@
 * Wire frame for the site
     * Each page will have a single module with potential instructions or questions below
     * Have additional modules be in separate tabs or links
-
 * Main Canvas
     * Main canvas will have a window that displays objects, time steps, and available components to add
     * Click on a component and open a side menu that lists it's feature. The features could be editable
@@ -26,5 +25,4 @@
         * Friction coefficient
         * Mass
         * Spring constants
-
-* Physicsjs!
+* [PhysicsJS](http://wellcaffeinated.net/PhysicsJS/)!
