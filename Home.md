@@ -1,4 +1,4 @@
-## Welcome to the Madadasa wiki!
+## Welcome to the Principia wiki!
 For those of you who are unaware (everyone), this is just a placeholder repository for a Computer Science capstone project at the University of Utah developed by:
 
 * [Sam Olds](http://github.com/samolds)
@@ -28,4 +28,4 @@ Also, I know that Dalton was interested in looking at my .vimrc file that I use 
 
 
 ### Meeting Minutes:
-* [9/24/15](https://github.com/samolds/madadasa/wiki/minutes-9.24.15)
+* [9/24/15](https://github.com/samolds/principia/wiki/minutes-9.24.15)
