@@ -17,10 +17,13 @@
     * initial_state: <json object>
     * rating: 1.0 - 5.0
     * tags: list of strings
+    * description: string
     * comments: list of Comment
     * public: public/private/unlisted(available to those shared)
     * type: kinematics/static/etc.
     * created_by: User
+    * thumbnail: blobstore
+    * created: timestamp
 * User
     * saved_sims: list of Simulation
     * faved_sims: list of Simulation
@@ -28,6 +31,7 @@
     * type: student/teacher/other
 * Comment
     * user: User
+    * created: timestamp
     * message: string
     * rating: 1.0 - 5.0
     * replies: list of Comment
