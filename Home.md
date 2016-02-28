@@ -1,12 +1,16 @@
 ## Welcome to the Principia wiki!
-For those of you who are unaware (everyone), this is just a placeholder repository for a Computer Science capstone project at the University of Utah developed by:
+Principia is an educational physics playground emphasizing visualizations and interactability.
+
+This web-based project is designed to helps students reinforce key concepts through visualizing physical scenarios. A user can build a system by dragging and dropping elements like ramps, pulleys, or springs into a frame in their browser. Then the simulation can be run to see the elements interact with each other over time, with the ability to pause the simulation at any point and query the state of an element. Users can save their simulations and share them with others. Special privileges are available for instructor accounts to manage a classroom, including the ability to incorporate quizzes or assignments into their physics system.
+
+Principia serves as a powerful supplement to any physics classroom or as a playground that would allow students to further explore concepts in a visually exciting way.
+
+This is a Computer Science senior capstone project at the University of Utah by:
 
 * [Sam Olds](http://github.com/samolds)
 * [Danny Petersen](http://github.com/dannylp)
 * [Matthew Turner](http://github.com/matthewturnercs)
 * [Dalton Wallace](http://github.com/daltonwallace)
-
-The actual project idea has not fully been decided on yet.
 
 ### Team Stuff
 I'm going to try and make a little Git reference sheet of the stuff I find the most useful. There are plenty of other resources out there that will probably do a much better job than I can if you're interested in diving in deeper. But here's a quick reference sheet:
